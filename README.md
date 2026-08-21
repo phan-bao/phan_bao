@@ -1,44 +1,58 @@
-# Hi there, I'm Phan Văn Bảo 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello%20World!%20I'm%20Phan%20Bao&fontSize=70&fontAlignY=38&desc=Software%20Developer&descAlignY=51&descAlign=62" alt="header" />
+</div>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/bảo-phan-văn-a1558737b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<p align="center">
+  <a href="https://github.com/phan-bao">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&random=false&width=500&lines=Software+Developer;Passionate+about+OOP+%26+Algorithms;Always+learning+new+technologies!" alt="Typing SVG" />
   </a>
 </p>
 
-### Full-Stack Developer | Project Manager
+## 👨‍💻 About Me
 
-Welcome to my GitHub profile! I am a passionate developer currently in my final year, specializing in building robust web applications and managing cross-functional development teams. 
+I am a Software Developer with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant design and robust backend infrastructure.
 
-## 🚀 About Me
+- 🎓 Currently focusing on **Object Oriented Programming (OOP), Data Structures and Algorithms, and Software Requirement Specification**.
+- 💡 I enjoy building web applications and exploring AI solutions (Check out my *Meeting-App* and *Furniture-sales-on-the-web* projects!).
+- 🛠️ Currently working with: **PHP, Python, TypeScript**.
+- 👯 I’m looking to collaborate on Open Source projects and innovative tech solutions.
+- 📫 How to reach me: **[Thêm Email hoặc Link Facebook của bạn vào đây]**
 
-- 🔭 I’m currently leading a 5-member team developing a comprehensive Sales Management System for my graduation project.
-- 🌱 My technical focus spans across modern web technologies, from intuitive frontends to scalable backends.
-- ⚙️ I have a strong interest in system architecture (C4, UML), workflow automation, and server-side deployment.
-- 📈 I advocate for **Plan-Driven** development and Incremental models to ensure structured, high-quality project delivery.
-- 📫 Let's connect and discuss tech, projects, or opportunities!
+---
 
-## 💻 Tech Stack & Tools
+## 🛠️ My Tech Stack
 
-**Frontend & Backend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,python,ts,js,html,css,mysql,git,github,vscode&perline=10" alt="My Skills"/>
+  </a>
+</div>
+<br>
+<div align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</div>
 
-**Deployment & Operations:**  
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+---
 
-**Testing, Automation & Others:**  
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-ea4343?style=for-the-badge&logo=n8n&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+## 📊 GitHub Analytics
 
-## 📊 Phan Văn Bảo
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=phan-bao&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Phan Bao's GitHub Stats" />
+</div>
+<br>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=phan-bao&theme=tokyonight&hide_border=true&background=0D1117" alt="Phan Bao's GitHub Streak" />
+</div>
+<br>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phan-bao&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radium&hide_border=true" alt="Top Languages" />
-</p>
+---
+<div align="center">
+  <i>"Driven by the goal of building intelligent, maintainable software that solves complex real-world problems."</i>
+</div>
