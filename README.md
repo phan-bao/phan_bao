@@ -33,7 +33,18 @@ Currently, I am expanding my expertise into **AWS Cloud Architecture**, **Workfl
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 </div>
----
+
+## Skill
+
+<div align="center">
+  <img src="https://img.shields.io/badge/-Fullstack%20Development-007ACC?style=plastic" alt="Fullstack Development" />
+  <img src="https://img.shields.io/badge/-AWS%20Architecture-D35400?style=plastic" alt="AWS Architecture" />
+  <img src="https://img.shields.io/badge/-AI%20Engineering-C0392B?style=plastic" alt="AI Engineering" />
+  <img src="https://img.shields.io/badge/-System%20Design-27AE60?style=plastic" alt="System Design" />
+  <img src="https://img.shields.io/badge/-CI%2FCD%20Pipelines-DB00C5?style=plastic" alt="CI/CD Pipelines" />
+  <img src="https://img.shields.io/badge/-Software%20Engineering-D4AF37?style=plastic" alt="Software Engineering" />
+</div>
+<br>
 
 ## 🛠️ My Tech Stack
 
