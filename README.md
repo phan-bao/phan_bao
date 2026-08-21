@@ -12,11 +12,13 @@
 
 I am a **Software Developer** with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant frontend design and robust backend infrastructure, ensuring every line of code adds value and efficiency.
 
-Currently, I am expanding my expertise into **AWS Cloud Architecture** and **AI Engineering**, driven by the goal of building intelligent, maintainable software that solves complex real-world problems.
+My core strengths lie in **System Design** and **Software Architecture**. I leverage tools like UML and C4 models to blueprint clear, robust technical foundations, and I thrive in **Plan-Driven** development environments that ensure structured, high-quality lifecycles.
+
+Currently, I am expanding my expertise into **AWS Cloud Architecture**, **Workflow Automation**, and **AI Engineering**, driven by the goal of building intelligent, maintainable software that solves complex real-world problems.
 
 - 🚀 Actively working on comprehensive web solutions, focusing on clean architecture and optimal performance.
 - 👯 I’m looking to collaborate on Open Source projects and innovative tech solutions.
-- 📫 How to reach me: **[Thêm Email hoặc Link Facebook của bạn vào đây]**
+- 📫 How to reach me: **[phanbao1462004@gmail.com]**
 
 ---
 
