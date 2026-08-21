@@ -18,8 +18,21 @@ Currently, I am expanding my expertise into **AWS Cloud Architecture**, **Workfl
 
 - 🚀 Actively working on comprehensive web solutions, focusing on clean architecture and optimal performance.
 - 👯 I’m looking to collaborate on Open Source projects and innovative tech solutions.
-- 📫 How to reach me: **[phanbao1462004@gmail.com]**
 
+<div align="center">
+  <a href="mailto:email_cua_ban@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="phanbao1462004@gmail.com" />
+  </a>
+  <a href="https://linkedin.com/in/link-cua-ban">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://bsky.app/">
+    <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
+  </a>
+  <a href="https://facebook.com/link-cua-ban">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</div>
 ---
 
 ## 🛠️ My Tech Stack
