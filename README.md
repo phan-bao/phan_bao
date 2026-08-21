@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello%20World!%20I'm%20Phan%20Bao&fontSize=70&fontAlignY=38&desc=Full-stack%20Developer%20%7C%20Business%20Analyst&descAlignY=51&descAlign=62" alt="header" />
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello%20World!%20I'm%20Phan%20Bao&fontSize=70&fontAlignY=38&desc=Software%20Engineer%20%7C%20System%20Architect&descAlignY=51&descAlign=62" alt="header" />
 </div>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-I am a **Software Developer** and **Business Analyst** with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant frontend design and robust backend infrastructure, ensuring every line of code adds value and aligns perfectly with business requirements.
+I am a **Software Developer** with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant frontend design and robust backend infrastructure, ensuring every line of code adds value and aligns perfectly with business requirements.
 
 My core strengths lie in **System Design** and **Software Architecture**. I leverage tools like UML and C4 models to blueprint clear, robust technical foundations, and I thrive in **Plan-Driven** development environments that ensure structured, high-quality lifecycles from requirement gathering to rigorous testing.
 
