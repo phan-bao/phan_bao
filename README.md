@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello%20World!%20I'm%20Phan%20Bao&fontSize=70&fontAlignY=38&desc=Software%20Developer&descAlignY=51&descAlign=62" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello%20World!%20I'm%20Phan%20Bao&fontSize=70&fontAlignY=38&desc=Full-stack%20Developer&descAlignY=51&descAlign=62" alt="header" />
 </div>
 
 <p align="center">
   <a href="https://github.com/phan-bao">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&random=false&width=500&lines=Software+Developer;Passionate+about+OOP+%26+Algorithms;Always+learning+new+technologies!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&random=false&width=600&lines=Full-stack+Developer;Architecting+Scalable+Applications;Bridging+Frontend+%26+Backend;AWS+Cloud+%26+AI+Engineering+Enthusiast!" alt="Typing SVG" />
   </a>
 </p>
 
 ## 👨‍💻 About Me
 
-I am a Software Developer with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant design and robust backend infrastructure.
+I am a **Software Developer** with a deep passion for architecting scalable applications and crafting intuitive user experiences. I focus on bridging the gap between elegant frontend design and robust backend infrastructure, ensuring every line of code adds value and efficiency.
 
-- 🎓 Currently focusing on **Object Oriented Programming (OOP), Data Structures and Algorithms, and Software Requirement Specification**.
-- 💡 I enjoy building web applications and exploring AI solutions (Check out my *Meeting-App* and *Furniture-sales-on-the-web* projects!).
-- 🛠️ Currently working with: **PHP, Python, TypeScript**.
+Currently, I am expanding my expertise into **AWS Cloud Architecture** and **AI Engineering**, driven by the goal of building intelligent, maintainable software that solves complex real-world problems.
+
+- 🚀 Actively working on comprehensive web solutions, focusing on clean architecture and optimal performance.
 - 👯 I’m looking to collaborate on Open Source projects and innovative tech solutions.
 - 📫 How to reach me: **[Thêm Email hoặc Link Facebook của bạn vào đây]**
 
@@ -24,16 +24,18 @@ I am a Software Developer with a deep passion for architecting scalable applicat
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,ts,js,html,css,mysql,git,github,vscode&perline=10" alt="My Skills"/>
+    <!-- Đã thêm PostgreSQL, MongoDB, Docker và các icon chuẩn -->
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,php,python,postgres,mongodb,mysql,docker,ubuntu,git&perline=12" alt="My Skills"/>
   </a>
 </div>
 <br>
 <div align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 </div>
 
 ---
@@ -50,9 +52,4 @@ I am a Software Developer with a deep passion for architecting scalable applicat
 <br>
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phan-bao&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
-
----
-<div align="center">
-  <i>"Driven by the goal of building intelligent, maintainable software that solves complex real-world problems."</i>
 </div>
